@@ -47,7 +47,7 @@
   {
     "models": "Husqvarna TC 250",
     "from": 2014,
-    "to": 2026
+    "to": 2027
   },
   {
     "models": "Husqvarna TC 250 Heritage Edition",
@@ -57,7 +57,7 @@
   {
     "models": "Husqvarna TC 300",
     "from": 2025,
-    "to": ""
+    "to": 2027
   },
   {
     "models": "Husqvarna TC 300 Heritage Edition",
@@ -67,7 +67,7 @@
   {
     "models": "Husqvarna TE 250",
     "from": 2014,
-    "to": 2026
+    "to": 2027
   },
   {
     "models": "Husqvarna TE 250",
@@ -82,7 +82,7 @@
   {
     "models": "Husqvarna TE 300",
     "from": 2014,
-    "to": 2026
+    "to": 2027
   },
   {
     "models": "Husqvarna TE 300 Heritage Edition",
@@ -92,7 +92,7 @@
   {
     "models": "Husqvarna TE 300 Pro",
     "from": 2024,
-    "to": 2026
+    "to": 2027
   },
   {
     "models": "Husqvarna TE 300i",
@@ -112,7 +112,7 @@
   {
     "models": "Husqvarna TX 300",
     "from": 2017,
-    "to": 2026
+    "to": 2027
   },
   {
     "models": "Husqvarna TX 300",
@@ -152,7 +152,7 @@
   {
     "models": "KTM EXC 300",
     "from": 2004,
-    "to": 2026
+    "to": 2027
   },
   {
     "models": "KTM EXC 300",
@@ -172,12 +172,12 @@
   {
     "models": "KTM EXC 300 HARDENDURO",
     "from": 2024,
-    "to": 2026
+    "to": 2027
   },
   {
     "models": "KTM EXC 300 Six Days",
     "from": 2017,
-    "to": 2026
+    "to": 2027
   },
   {
     "models": "KTM EXC 300 TPI ERZBERGRODEO",
@@ -202,12 +202,12 @@
   {
     "models": "KTM SX 250",
     "from": 2003,
-    "to": 2026
+    "to": 2027
   },
   {
     "models": "KTM SX 300",
     "from": 2023,
-    "to": 2026
+    "to": 2027
   },
   {
     "models": "KTM SXS 250",
@@ -217,7 +217,7 @@
   {
     "models": "KTM XC 250",
     "from": 2006,
-    "to": 2026
+    "to": 2027
   },
   {
     "models": "KTM XC 250 TPI",
@@ -227,7 +227,7 @@
   {
     "models": "KTM XC 300",
     "from": 2006,
-    "to": 2026
+    "to": 2027
   },
   {
     "models": "KTM XC 300 TPI",
@@ -237,12 +237,12 @@
   {
     "models": "KTM XC 300W",
     "from": 2006,
-    "to": 2026
+    "to": 2027
   },
   {
     "models": "KTM XC-W 250",
     "from": 2006,
-    "to": 2026
+    "to": 2027
   },
   {
     "models": "KTM XC-W 250 TPI",
@@ -262,7 +262,7 @@
   {
     "models": "KTM XC-W 300 HARDENDURO",
     "from": 2024,
-    "to": 2026
+    "to": 2027
   },
   {
     "models": "KTM XC-W 300 Six Days",
