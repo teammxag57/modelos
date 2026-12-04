@@ -125,6 +125,11 @@
     "to": ""
   },
   {
+    "models": "Husqvarna FC 250 Factory Edition",
+    "from": 2025,
+    "to": 2026
+  },
+  {
     "models": "Husqvarna FC 250 Heritage Edition",
     "from": 2023,
     "to": 2025
@@ -137,12 +142,7 @@
   {
     "models": "Husqvarna FC 250F",
     "from": 2023,
-    "to": 2026
-  },
-  {
-    "models": "Husqvarna FC 250F Factory Edition",
-    "from": 2025,
-    "to": 2026
+    "to": 2027
   },
   {
     "models": "Husqvarna FC 350 Heritage Edition",
@@ -152,7 +152,12 @@
   {
     "models": "Husqvarna FC 350F",
     "from": 2023,
-    "to": 2025
+    "to": 2027
+  },
+  {
+    "models": "Husqvarna FC 450 Factory Edition",
+    "from": 2025,
+    "to": 2026
   },
   {
     "models": "Husqvarna FC 450 Heritage Edition",
@@ -167,12 +172,7 @@
   {
     "models": "Husqvarna FC 450F",
     "from": 2023,
-    "to": 2026
-  },
-  {
-    "models": "Husqvarna FC 450F Factory Edition",
-    "from": 2025,
-    "to": 2026
+    "to": 2027
   },
   {
     "models": "Husqvarna FE 250 Heritage Edition",
@@ -182,7 +182,7 @@
   {
     "models": "Husqvarna FE 250F",
     "from": 2023,
-    "to": 2026
+    "to": 2027
   },
   {
     "models": "Husqvarna FE 350 Heritage Edition",
@@ -192,17 +192,17 @@
   {
     "models": "Husqvarna FE 350 Pro",
     "from": 2024,
-    "to": 2026
+    "to": 2027
   },
   {
     "models": "Husqvarna FE 350F",
     "from": 2024,
-    "to": 2026
+    "to": 2027
   },
   {
     "models": "Husqvarna FE 350s",
     "from": 2024,
-    "to": 2026
+    "to": 2027
   },
   {
     "models": "Husqvarna FE 350s Heritage Edition",
@@ -215,14 +215,14 @@
     "to": ""
   },
   {
-    "models": "Husqvarna FE 450F",
-    "from": 2024,
-    "to": 2026
-  },
-  {
-    "models": "Husqvarna FE 450F Heritage Edition",
+    "models": "Husqvarna FE 450 Heritage Edition",
     "from": 2025,
     "to": ""
+  },
+  {
+    "models": "Husqvarna FE 450F",
+    "from": 2024,
+    "to": 2027
   },
   {
     "models": "Husqvarna FE 501 Heritage Edition",
@@ -232,12 +232,12 @@
   {
     "models": "Husqvarna FE 501F",
     "from": 2024,
-    "to": 2026
+    "to": 2027
   },
   {
     "models": "Husqvarna FE 501s",
     "from": 2024,
-    "to": 2026
+    "to": 2027
   },
   {
     "models": "Husqvarna FE 501s Heritage Edition",
@@ -257,7 +257,7 @@
   {
     "models": "Husqvarna FS 450F",
     "from": 2025,
-    "to": 2026
+    "to": 2027
   },
   {
     "models": "Husqvarna FX 350 Heritage Edition",
@@ -267,7 +267,7 @@
   {
     "models": "Husqvarna FX 350F",
     "from": 2023,
-    "to": 2026
+    "to": 2027
   },
   {
     "models": "Husqvarna FX 450 Heritage Edition",
@@ -277,12 +277,12 @@
   {
     "models": "Husqvarna FX 450F",
     "from": 2023,
-    "to": 2025
+    "to": 2027
   },
   {
     "models": "Husqvarna TC 125",
     "from": 2023,
-    "to": 2026
+    "to": 2027
   },
   {
     "models": "Husqvarna TC 125 Heritage Edition",
@@ -302,7 +302,7 @@
   {
     "models": "Husqvarna TC 250",
     "from": 2023,
-    "to": 2026
+    "to": 2027
   },
   {
     "models": "Husqvarna TC 250 Heritage Edition",
@@ -312,7 +312,7 @@
   {
     "models": "Husqvarna TC 300",
     "from": 2025,
-    "to": ""
+    "to": 2027
   },
   {
     "models": "Husqvarna TC 300 Heritage Edition",
@@ -322,12 +322,12 @@
   {
     "models": "Husqvarna TE 125",
     "from": 2025,
-    "to": 2026
+    "to": 2027
   },
   {
     "models": "Husqvarna TE 150",
     "from": 2024,
-    "to": 2026
+    "to": 2027
   },
   {
     "models": "Husqvarna TE 150 Heritage Edition",
@@ -337,7 +337,7 @@
   {
     "models": "Husqvarna TE 250",
     "from": 2024,
-    "to": 2026
+    "to": 2027
   },
   {
     "models": "Husqvarna TE 250 Heritage Edition",
@@ -347,7 +347,7 @@
   {
     "models": "Husqvarna TE 300",
     "from": 2023,
-    "to": 2026
+    "to": 2027
   },
   {
     "models": "Husqvarna TE 300 Heritage Edition",
@@ -357,12 +357,12 @@
   {
     "models": "Husqvarna TE 300 Pro",
     "from": 2024,
-    "to": 2026
+    "to": 2027
   },
   {
     "models": "Husqvarna TX 300",
     "from": 2023,
-    "to": 2026
+    "to": 2027
   },
   {
     "models": "Husqvarna TX 300 Heritage Edition",
@@ -387,7 +387,7 @@
   {
     "models": "KTM EXC 300",
     "from": 2023,
-    "to": 2026
+    "to": 2027
   },
   {
     "models": "KTM EXC 300 Champion Edition",
@@ -397,42 +397,42 @@
   {
     "models": "KTM EXC 300 HARDENDURO",
     "from": 2024,
-    "to": 2026
+    "to": 2027
   },
   {
     "models": "KTM EXC 300 Six Days",
     "from": 2024,
-    "to": 2026
-  },
-  {
-    "models": "KTM EXC 350F Champion Edition",
-    "from": 2025,
-    "to": ""
+    "to": 2027
   },
   {
     "models": "KTM EXC 450F",
     "from": 2024,
-    "to": 2026
-  },
-  {
-    "models": "KTM EXC 450F Champion Edition",
-    "from": 2025,
-    "to": ""
+    "to": 2027
   },
   {
     "models": "KTM EXC 500F",
     "from": 2024,
-    "to": 2026
+    "to": 2027
+  },
+  {
+    "models": "KTM EXC-F 350 Champion Edition",
+    "from": 2025,
+    "to": ""
   },
   {
     "models": "KTM EXC-F 350 Six Days",
     "from": 2025,
-    "to": 2026
+    "to": 2027
+  },
+  {
+    "models": "KTM EXC-F 450 Champion Edition",
+    "from": 2025,
+    "to": ""
   },
   {
     "models": "KTM EXC-F 450 Six Days",
     "from": 2024,
-    "to": 2026
+    "to": 2027
   },
   {
     "models": "KTM EXC-F 500 Champion Edition",
@@ -442,27 +442,27 @@
   {
     "models": "KTM EXC-F 500 Six Days",
     "from": 2024,
-    "to": 2026
+    "to": 2027
   },
   {
     "models": "KTM Freeride E",
     "from": 2025,
-    "to": ""
+    "to": 2027
   },
   {
     "models": "KTM Rally Replica 450",
     "from": 2024,
-    "to": 2026
+    "to": 2027
   },
   {
     "models": "KTM SMR 450",
     "from": 2023,
-    "to": 2026
+    "to": 2027
   },
   {
     "models": "KTM SX 125",
     "from": 2023,
-    "to": 2026
+    "to": 2027
   },
   {
     "models": "KTM SX 150",
@@ -472,32 +472,32 @@
   {
     "models": "KTM SX 250",
     "from": 2023,
-    "to": 2026
+    "to": 2027
   },
   {
     "models": "KTM SX 250F",
     "from": 2023,
-    "to": 2026
-  },
-  {
-    "models": "KTM SX 250F Adamo Edition",
-    "from": 2025,
-    "to": ""
+    "to": 2027
   },
   {
     "models": "KTM SX 300",
     "from": 2023,
-    "to": 2026
+    "to": 2027
   },
   {
     "models": "KTM SX 350F",
     "from": 2023,
-    "to": 2026
+    "to": 2027
   },
   {
     "models": "KTM SX 450F",
     "from": 2023,
-    "to": 2026
+    "to": 2027
+  },
+  {
+    "models": "KTM SX-F 250 Adamo Edition",
+    "from": 2025,
+    "to": ""
   },
   {
     "models": "KTM SX-F 250 Factory Edition",
@@ -512,52 +512,47 @@
   {
     "models": "KTM XC 125",
     "from": 2023,
-    "to": 2025
+    "to": 2027
   },
   {
     "models": "KTM XC 125W",
     "from": 2025,
-    "to": 2026
+    "to": 2027
   },
   {
     "models": "KTM XC 150W",
     "from": 2024,
-    "to": 2026
+    "to": 2027
   },
   {
     "models": "KTM XC 250",
     "from": 2023,
-    "to": 2026
-  },
-  {
-    "models": "KTM XC 250W",
-    "from": 2023,
-    "to": ""
+    "to": 2027
   },
   {
     "models": "KTM XC 300",
     "from": 2023,
-    "to": 2026
+    "to": 2027
   },
   {
     "models": "KTM XC 300W",
     "from": 2024,
-    "to": 2026
+    "to": 2027
   },
   {
-    "models": "KTM XC 300W",
+    "models": "KTM XC 450FW",
     "from": 2023,
-    "to": ""
+    "to": 2027
   },
   {
     "models": "KTM XC-F 250",
     "from": 2023,
-    "to": 2026
+    "to": 2027
   },
   {
     "models": "KTM XC-F 350",
     "from": 2023,
-    "to": 2025
+    "to": 2027
   },
   {
     "models": "KTM XC-F 350 Factory Edition",
@@ -567,12 +562,12 @@
   {
     "models": "KTM XC-F 450",
     "from": 2023,
-    "to": 2026
+    "to": 2027
   },
   {
-    "models": "KTM XCF-W 450",
+    "models": "KTM XC-W 250",
     "from": 2023,
-    "to": 2025
+    "to": ""
   },
   {
     "models": "KTM XC-W 300 Champion Edition",
@@ -587,7 +582,12 @@
   {
     "models": "KTM XC-W 300 HARDENDURO",
     "from": 2024,
-    "to": 2026
+    "to": 2027
+  },
+  {
+    "models": "KTM XC-W 300 TPI",
+    "from": 2023,
+    "to": ""
   },
   {
     "models": "KTM XW-F 350",
@@ -617,7 +617,7 @@
   {
     "models": "Triumph TF 450C",
     "from": 2025,
-    "to": ""
+    "to": 2026
   },
   {
     "models": "Triumph TF 450E",
