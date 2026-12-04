@@ -1,0 +1,267 @@
+[
+  {
+    "models": "Frente / Delantera/Front/Avant",
+    "from": "",
+    "to": ""
+  },
+  {
+    "models": "Gasgas HALLEY 2T 125 EH",
+    "from": 2009,
+    "to": ""
+  },
+  {
+    "models": "Gasgas HALLEY 2T 125 SM",
+    "from": 2009,
+    "to": ""
+  },
+  {
+    "models": "Gasgas MC 50",
+    "from": 2021,
+    "to": 2026
+  },
+  {
+    "models": "Gasgas MC 65",
+    "from": 2021,
+    "to": 2026
+  },
+  {
+    "models": "Gasgas MC-E 2",
+    "from": 2024,
+    "to": 2025
+  },
+  {
+    "models": "Gasgas MC-E 3",
+    "from": 2023,
+    "to": 2025
+  },
+  {
+    "models": "Gasgas MC-E 5",
+    "from": 2021,
+    "to": 2025
+  },
+  {
+    "models": "Husqvarna CR 65",
+    "from": 2012,
+    "to": ""
+  },
+  {
+    "models": "Husqvarna EE 2",
+    "from": 2023,
+    "to": 2027
+  },
+  {
+    "models": "Husqvarna EE 2.12",
+    "from": 2027,
+    "to": ""
+  },
+  {
+    "models": "Husqvarna EE 3",
+    "from": 2023,
+    "to": 2024
+  },
+  {
+    "models": "Husqvarna EE 5",
+    "from": 2020,
+    "to": 2027
+  },
+  {
+    "models": "Husqvarna TC 50",
+    "from": 2017,
+    "to": 2027
+  },
+  {
+    "models": "Husqvarna TC 50 Mini",
+    "from": 2023,
+    "to": ""
+  },
+  {
+    "models": "Husqvarna TC 65",
+    "from": 2017,
+    "to": 2027
+  },
+  {
+    "models": "KTM SX 50",
+    "from": 2012,
+    "to": 2027
+  },
+  {
+    "models": "KTM SX 50 Factory Edition",
+    "from": 2021,
+    "to": 2026
+  },
+  {
+    "models": "KTM SX 50 Mini",
+    "from": 2012,
+    "to": 2023
+  },
+  {
+    "models": "KTM SX 60",
+    "from": 1998,
+    "to": 2000
+  },
+  {
+    "models": "KTM SX 65",
+    "from": 1998,
+    "to": 2027
+  },
+  {
+    "models": "KTM SXE 2",
+    "from": 2024,
+    "to": 2027
+  },
+  {
+    "models": "KTM SXE 2.12",
+    "from": 2027,
+    "to": ""
+  },
+  {
+    "models": "KTM SXE 3",
+    "from": 2023,
+    "to": 2025
+  },
+  {
+    "models": "KTM SXE 5",
+    "from": 2020,
+    "to": 2027
+  },
+  {
+    "models": "KTM SX PRO SR 50",
+    "from": 2013,
+    "to": 2014
+  },
+  {
+    "models": "KTM SXS 65",
+    "from": 2013,
+    "to": 2014
+  },
+  {
+    "models": "KTM XC 65",
+    "from": 2008,
+    "to": 2009
+  },
+  {
+    "models": "Suzuki RM 125",
+    "from": 1987,
+    "to": 1995
+  },
+  {
+    "models": "Suzuki RM 250",
+    "from": 1987,
+    "to": 1995
+  },
+  {
+    "models": "TM Racing EN 125",
+    "from": 1996,
+    "to": 2004
+  },
+  {
+    "models": "TM Racing EN 250",
+    "from": 1996,
+    "to": 2004
+  },
+  {
+    "models": "TM Racing EN 250F",
+    "from": 2002,
+    "to": 2004
+  },
+  {
+    "models": "TM Racing EN 300",
+    "from": 1997,
+    "to": 2004
+  },
+  {
+    "models": "TM Racing EN 400F",
+    "from": 2002,
+    "to": 2003
+  },
+  {
+    "models": "TM Racing EN 450F",
+    "from": 2004,
+    "to": ""
+  },
+  {
+    "models": "TM Racing EN 530F",
+    "from": 2002,
+    "to": 2004
+  },
+  {
+    "models": "TM Racing MX 125",
+    "from": 1996,
+    "to": 2004
+  },
+  {
+    "models": "TM Racing MX 250",
+    "from": 1996,
+    "to": 2004
+  },
+  {
+    "models": "TM Racing MX 250F",
+    "from": 2002,
+    "to": 2004
+  },
+  {
+    "models": "TM Racing MX 300",
+    "from": 1997,
+    "to": 2004
+  },
+  {
+    "models": "TM Racing MX 400F",
+    "from": 2002,
+    "to": 2003
+  },
+  {
+    "models": "TM Racing MX 450F",
+    "from": 2004,
+    "to": ""
+  },
+  {
+    "models": "TM Racing MX 530F",
+    "from": 2002,
+    "to": 2004
+  },
+  {
+    "models": "TM Racing MX 85",
+    "from": 2006,
+    "to": 2009
+  },
+  {
+    "models": "Traseira/Rear/Trasera/Arri�re",
+    "from": "",
+    "to": ""
+  },
+  {
+    "models": "Sherco Enduro 50",
+    "from": 2004,
+    "to": 2018
+  },
+  {
+    "models": "Sherco SM R 50",
+    "from": 2020,
+    "to": 2023
+  },
+  {
+    "models": "Sherco SM RS 50",
+    "from": 2020,
+    "to": 2024
+  },
+  {
+    "models": "Sherco X-Ride 1.25",
+    "from": 2014,
+    "to": ""
+  },
+  {
+    "models": "Sherco X-Ride 125",
+    "from": 2012,
+    "to": ""
+  },
+  {
+    "models": "Sherco X-Ride 2.9",
+    "from": 2012,
+    "to": ""
+  },
+  {
+    "models": "Sherco X-Ride 2.90",
+    "from": 2014,
+    "to": ""
+  }
+]
