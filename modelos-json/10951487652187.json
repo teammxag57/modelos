@@ -90,22 +90,22 @@
     "to": 2025
   },
   {
-    "models": "KTM 125 SX ",
+    "models": "KTM SX 125",
     "from": 2023,
     "to": 2025
   },
   {
-    "models": "KTM 150 SX",
+    "models": "KTM SX 150",
     "from": 2025,
     "to": ""
   },
   {
-    "models": "KTM 250 SX ",
+    "models": "KTM SX 250",
     "from": 2023,
     "to": 2025
   },
   {
-    "models": "KTM 300 SX ",
+    "models": "KTM SX 300",
     "from": 2023,
     "to": 2025
   },
@@ -175,17 +175,17 @@
     "to": ""
   },
   {
-    "models": "Husqvarna FC 250 ",
+    "models": "Husqvarna FC 250F",
     "from": 2023,
     "to": 2025
   },
   {
-    "models": "Husqvarna FC 350 ",
+    "models": "Husqvarna FC 350F",
     "from": 2023,
     "to": 2025
   },
   {
-    "models": "Husqvarna FC 450 ",
+    "models": "Husqvarna FC 450F",
     "from": 2023,
     "to": 2025
   },
@@ -225,17 +225,17 @@
     "to": 2025
   },
   {
-    "models": "Husqvarna TX 300I ",
+    "models": "Husqvarna TX 300",
     "from": 2023,
     "to": 2025
   },
   {
-    "models": "Husqvarna FX 350 ",
+    "models": "Husqvarna FX 350F",
     "from": 2023,
     "to": 2025
   },
   {
-    "models": "Husqvarna FX 450 ",
+    "models": "Husqvarna FX 450F",
     "from": 2023,
     "to": 2025
   }
