@@ -1,0 +1,137 @@
+[
+  {
+    "models": "Gasgas EC 125",
+    "from": 1997,
+    "to": 2017
+  },
+  {
+    "models": "Gasgas EC 200",
+    "from": 1997,
+    "to": 2017
+  },
+  {
+    "models": "Gasgas EC 250",
+    "from": 1997,
+    "to": 2017
+  },
+  {
+    "models": "Gasgas EC 250F",
+    "from": 2010,
+    "to": 2015
+  },
+  {
+    "models": "Gasgas EC 300",
+    "from": 1997,
+    "to": 2017
+  },
+  {
+    "models": "Gasgas EC 300F",
+    "from": 2013,
+    "to": 2015
+  },
+  {
+    "models": "Gasgas EC 400F",
+    "from": 2002,
+    "to": 2003
+  },
+  {
+    "models": "Gasgas EC 450F",
+    "from": 2003,
+    "to": 2015
+  },
+  {
+    "models": "Gasgas EC 515F",
+    "from": 2008,
+    "to": 2009
+  },
+  {
+    "models": "Gasgas MC 125",
+    "from": 2000,
+    "to": 2015
+  },
+  {
+    "models": "Gasgas MC 250",
+    "from": 1997,
+    "to": 2012
+  },
+  {
+    "models": "Yamaha WR 250F ",
+    "from": 2001,
+    "to": 2024
+  },
+  {
+    "models": "Yamaha WR 400F ",
+    "from": 2098,
+    "to": ""
+  },
+  {
+    "models": "Yamaha WR 426F ",
+    "from": 2001,
+    "to": 2002
+  },
+  {
+    "models": "Yamaha WR 450F ",
+    "from": 2003,
+    "to": 2023
+  },
+  {
+    "models": "Yamaha YZ 125 ",
+    "from": 2097,
+    "to": 2027
+  },
+  {
+    "models": "Yamaha YZ 125X ",
+    "from": 2020,
+    "to": 2027
+  },
+  {
+    "models": "Yamaha YZ 250 ",
+    "from": 2097,
+    "to": 2027
+  },
+  {
+    "models": "Yamaha YZ 250F ",
+    "from": 2001,
+    "to": 2023
+  },
+  {
+    "models": "Yamaha YZ 250FX ",
+    "from": 2015,
+    "to": 2024
+  },
+  {
+    "models": "Yamaha YZ 250X ",
+    "from": 2016,
+    "to": 2027
+  },
+  {
+    "models": "Yamaha YZ 400F ",
+    "from": 2098,
+    "to": 2099
+  },
+  {
+    "models": "Yamaha YZ 426F ",
+    "from": 2000,
+    "to": 2002
+  },
+  {
+    "models": "Yamaha YZ 450F ",
+    "from": 2003,
+    "to": 2022
+  },
+  {
+    "models": "Yamaha YZ 450FX ",
+    "from": 2016,
+    "to": 2023
+  },
+  {
+    "models": "Yamaha YZ 65 ",
+    "from": 2018,
+    "to": 2027
+  },
+  {
+    "models": "Yamaha YZ 85 ",
+    "from": 2002,
+    "to": 2027
+  }
+]
