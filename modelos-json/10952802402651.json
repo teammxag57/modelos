@@ -1,6 +1,21 @@
 [
   {
-    "models": "Kawasaki KX 450F",
+    "models": "Husqvarna FC 250 Factory Edition",
+    "from": 2027,
+    "to": ""
+  },
+  {
+    "models": "Husqvarna FC 450 Factory Edition",
+    "from": 2027,
+    "to": ""
+  },
+  {
+    "models": "KTM 250 SX-F Factory Edition",
+    "from": 2027,
+    "to": ""
+  },
+  {
+    "models": "KTM 450 SX-F Factory Edition",
     "from": 2027,
     "to": ""
   }
