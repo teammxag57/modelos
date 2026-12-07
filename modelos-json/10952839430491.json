@@ -1,0 +1,32 @@
+[
+  {
+    "models": "TM Racing EN 250F",
+    "from": 2022,
+    "to": 2027
+  },
+  {
+    "models": "TM Racing EN 450F",
+    "from": 2022,
+    "to": 2027
+  },
+  {
+    "models": "TM Racing EN 530F",
+    "from": 2022,
+    "to": 2027
+  },
+  {
+    "models": "TM Racing MX 250F",
+    "from": 2022,
+    "to": 2027
+  },
+  {
+    "models": "TM Racing MX 450F",
+    "from": 2022,
+    "to": 2027
+  },
+  {
+    "models": "TM Racing MX 530F",
+    "from": 2022,
+    "to": 2027
+  }
+]
