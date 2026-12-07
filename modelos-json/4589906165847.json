@@ -2,12 +2,17 @@
   {
     "models": "Fantic XE 125",
     "from": 2023,
-    "to": 2025
+    "to": 2027
   },
   {
     "models": "Fantic XX 125",
     "from": 2023,
-    "to": 2026
+    "to": 2027
+  },
+  {
+    "models": "Fantic XX 250",
+    "from": 2023,
+    "to": 2027
   },
   {
     "models": "GasGas EC 250",
@@ -180,6 +185,11 @@
     "to": 2023
   },
   {
+    "models": "KTM EXC 250",
+    "from": 2017,
+    "to": 2023
+  },
+  {
     "models": "KTM EXC 250F",
     "from": 2017,
     "to": 2023
@@ -200,31 +210,6 @@
     "to": 2023
   },
   {
-    "models": "KTM EXC 350F",
-    "from": 2017,
-    "to": 2023
-  },
-  {
-    "models": "KTM EXC 450F",
-    "from": 2017,
-    "to": 2023
-  },
-  {
-    "models": "KTM EXC 500F",
-    "from": 2017,
-    "to": 2023
-  },
-  {
-    "models": "KTM EXC 525F",
-    "from": 2017,
-    "to": 2023
-  },
-  {
-    "models": "KTM EXC 530F",
-    "from": 2017,
-    "to": 2023
-  },
-  {
     "models": "KTM SX 125",
     "from": 2016,
     "to": 2022
@@ -235,13 +220,13 @@
     "to": 2022
   },
   {
-    "models": "KTM SX 250F",
-    "from": 2016,
+    "models": "KTM SX 250",
+    "from": 2017,
     "to": 2022
   },
   {
     "models": "KTM SX 250F",
-    "from": 2017,
+    "from": 2016,
     "to": 2022
   },
   {
@@ -250,24 +235,19 @@
     "to": 2022
   },
   {
-    "models": "KTM SX 450F",
-    "from": 2016,
-    "to": 2022
-  },
-  {
-    "models": "KTM XC 150",
-    "from": 2016,
+    "models": "KTM XC 125",
+    "from": 2017,
     "to": 2022
   },
   {
     "models": "KTM XC 150W",
-    "from": 2016,
-    "to": 2022
+    "from": 2017,
+    "to": 2023
   },
   {
     "models": "KTM XC 250",
     "from": 2017,
-    "to": 2022
+    "to": 2023
   },
   {
     "models": "KTM XC 250W",
@@ -280,23 +260,18 @@
     "to": 2023
   },
   {
-    "models": "KTM XC 300W",
-    "from": 2017,
-    "to": 2023
-  },
-  {
-    "models": "KTM XC 300W",
+    "models": "KTM XC 300",
     "from": 2019,
     "to": 2022
   },
   {
     "models": "KTM XC 300W",
-    "from": 2019,
+    "from": 2017,
     "to": 2023
   },
   {
-    "models": "KTM XC 450W",
-    "from": 2017,
+    "models": "KTM XC 300W",
+    "from": 2019,
     "to": 2023
   },
   {
@@ -307,21 +282,6 @@
   {
     "models": "KTM XC-F 250W",
     "from": 2017,
-    "to": 2022
-  },
-  {
-    "models": "KTM XC-F 350",
-    "from": 2016,
-    "to": 2022
-  },
-  {
-    "models": "KTM XC-F 350W",
-    "from": 2017,
-    "to": 2023
-  },
-  {
-    "models": "KTM XC-F 450",
-    "from": 2016,
     "to": 2022
   }
 ]
