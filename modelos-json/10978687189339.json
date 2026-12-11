@@ -17,7 +17,7 @@
   {
     "models": "Fantic XE 310F",
     "from": 2025,
-    "to": 0
+    "to": ""
   },
   {
     "models": "Fantic XE 450F",
@@ -27,7 +27,7 @@
   {
     "models": "Fantic XE 450F RALLY",
     "from": 2023,
-    "to": 0
+    "to": ""
   },
   {
     "models": "Fantic XX 125",
