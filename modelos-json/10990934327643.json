@@ -1,0 +1,952 @@
+[
+  {
+    "models": "Adly ATV 320 S",
+    "from": 2007,
+    "to": 2026
+  },
+  {
+    "models": "Adly ATV 320 U",
+    "from": 2007,
+    "to": 2026
+  },
+  {
+    "models": "Apache RLX 400",
+    "from": 2010,
+    "to": 2026
+  },
+  {
+    "models": "Apache RLX 450",
+    "from": 2008,
+    "to": 2026
+  },
+  {
+    "models": "Aprilia Habana 125 Custom / Retro 4T",
+    "from": 1999,
+    "to": 2026
+  },
+  {
+    "models": "Aprilia Leonardo 125",
+    "from": 1995,
+    "to": 1998
+  },
+  {
+    "models": "Aprilia Leonardo 150",
+    "from": 1998,
+    "to": 2001
+  },
+  {
+    "models": "Aprilia Scarabeo 125 4T",
+    "from": 1999,
+    "to": 2006
+  },
+  {
+    "models": "Aprilia Scarabeo 150 4T",
+    "from": 1999,
+    "to": 2026
+  },
+  {
+    "models": "Aprilia Scarabeo 200 4T",
+    "from": 2000,
+    "to": 2006
+  },
+  {
+    "models": "Aprilia Sport City 125",
+    "from": 2004,
+    "to": 2008
+  },
+  {
+    "models": "Bajaj Pulsar 200 NS",
+    "from": 2013,
+    "to": 2014
+  },
+  {
+    "models": "Bajaj Pulsar AS200",
+    "from": 2015,
+    "to": 2016
+  },
+  {
+    "models": "Bajaj Pulsar NS200",
+    "from": 2017,
+    "to": 2026
+  },
+  {
+    "models": "Benelli Adiva 150",
+    "from": 2001,
+    "to": 2006
+  },
+  {
+    "models": "Benelli Caf�nero 250",
+    "from": 2012,
+    "to": 2026
+  },
+  {
+    "models": "Benelli Leoncino 500",
+    "from": 2018,
+    "to": 2026
+  },
+  {
+    "models": "Benelli Leoncino 500 Trail",
+    "from": 2018,
+    "to": 2026
+  },
+  {
+    "models": "Benelli TRK 502",
+    "from": 2017,
+    "to": 2026
+  },
+  {
+    "models": "Benelli TRK 502X",
+    "from": 2018,
+    "to": 2026
+  },
+  {
+    "models": "Benelli Velvet 125",
+    "from": 1999,
+    "to": 2026
+  },
+  {
+    "models": "Benelli Velvet 250",
+    "from": 2000,
+    "to": 2026
+  },
+  {
+    "models": "Beta RR 125 4T Enduro LC",
+    "from": 2010,
+    "to": 2026
+  },
+  {
+    "models": "Beta RR 125 4T Motard LC",
+    "from": 2010,
+    "to": 2026
+  },
+  {
+    "models": "Bombardier Rally 200 Rotax",
+    "from": 2003,
+    "to": 2005
+  },
+  {
+    "models": "Cagiva Raptor 650",
+    "from": 2000,
+    "to": 2026
+  },
+  {
+    "models": "Cagiva V Raptor 650",
+    "from": 2000,
+    "to": 2026
+  },
+  {
+    "models": "Can-Am DS 250",
+    "from": 2006,
+    "to": 2026
+  },
+  {
+    "models": "Can-Am Rally 200 Rotax",
+    "from": 2006,
+    "to": 2007
+  },
+  {
+    "models": "CCM 404E/DS",
+    "from": 2003,
+    "to": 2026
+  },
+  {
+    "models": "CCM FT35",
+    "from": 2005,
+    "to": 2026
+  },
+  {
+    "models": "CCM R35",
+    "from": 2006,
+    "to": 2026
+  },
+  {
+    "models": "CCM R35 Factory Big Bore 434",
+    "from": 2006,
+    "to": 2026
+  },
+  {
+    "models": "CCM SR40",
+    "from": 2007,
+    "to": 2026
+  },
+  {
+    "models": "E-Ton VXL 250 Vector",
+    "from": 2007,
+    "to": 2026
+  },
+  {
+    "models": "E-Ton VXL 300 ST Vector",
+    "from": 2010,
+    "to": 2026
+  },
+  {
+    "models": "Gasgas Wild HP 450",
+    "from": 2003,
+    "to": 2026
+  },
+  {
+    "models": "Gasgas EC 250F",
+    "from": 2010,
+    "to": 2011
+  },
+  {
+    "models": "Gasgas EC 250F SIX",
+    "from": 2010,
+    "to": 2011
+  },
+  {
+    "models": "Gasgas EC 450F",
+    "from": 2008,
+    "to": 2010
+  },
+  {
+    "models": "Gasgas EC 450F",
+    "from": 2013,
+    "to": 2026
+  },
+  {
+    "models": "Gasgas EC 515F SR",
+    "from": 2008,
+    "to": 2010
+  },
+  {
+    "models": "Gasgas FSE 450",
+    "from": 2003,
+    "to": 2026
+  },
+  {
+    "models": "Gasgas Halley 450 R",
+    "from": 2008,
+    "to": 2026
+  },
+  {
+    "models": "Gasgas Pampera 400",
+    "from": 2006,
+    "to": 2026
+  },
+  {
+    "models": "Gasgas SM 400 FSE 4T",
+    "from": 2002,
+    "to": 2026
+  },
+  {
+    "models": "Gasgas SM 450",
+    "from": 2004,
+    "to": 2026
+  },
+  {
+    "models": "Gasgas SM 515",
+    "from": 2008,
+    "to": 2010
+  },
+  {
+    "models": "Gasgas SM Halley 450",
+    "from": 2009,
+    "to": 2009
+  },
+  {
+    "models": "Gilera Soho 125",
+    "from": 2009,
+    "to": 2011
+  },
+  {
+    "models": "Harley Davidson Street 500",
+    "from": 2015,
+    "to": 2026
+  },
+  {
+    "models": "Harley Davidson Street 750",
+    "from": 2015,
+    "to": 2026
+  },
+  {
+    "models": "Honda CBR 125 R",
+    "from": 2004,
+    "to": 2026
+  },
+  {
+    "models": "Husqvarna SMS4 125",
+    "from": 2011,
+    "to": 2026
+  },
+  {
+    "models": "Husqvarna TE 125",
+    "from": 2011,
+    "to": 2013
+  },
+  {
+    "models": "Hyosung GT 125",
+    "from": 2003,
+    "to": 2026
+  },
+  {
+    "models": "Hyosung GT 125 R",
+    "from": 2006,
+    "to": 2026
+  },
+  {
+    "models": "Hyosung GT 250 Comet",
+    "from": 2003,
+    "to": 2026
+  },
+  {
+    "models": "Hyosung GT 250 EFI Comet",
+    "from": 2008,
+    "to": 2026
+  },
+  {
+    "models": "Hyosung GT 250 R",
+    "from": 2006,
+    "to": 2008
+  },
+  {
+    "models": "Hyosung GT 250 R EFI",
+    "from": 2008,
+    "to": 2026
+  },
+  {
+    "models": "Hyosung GT 650 Comet",
+    "from": 2003,
+    "to": 2026
+  },
+  {
+    "models": "Hyosung GT 650 EFI Comet",
+    "from": 2008,
+    "to": 2026
+  },
+  {
+    "models": "Hyosung GT 650 N",
+    "from": 2012,
+    "to": 2026
+  },
+  {
+    "models": "Hyosung GT 650 R",
+    "from": 2006,
+    "to": 2008
+  },
+  {
+    "models": "Hyosung GT 650 R EFI",
+    "from": 2008,
+    "to": 2026
+  },
+  {
+    "models": "Hyosung GT 650 S",
+    "from": 2006,
+    "to": 2008
+  },
+  {
+    "models": "Hyosung GV 125 Aquila",
+    "from": 2000,
+    "to": 2026
+  },
+  {
+    "models": "Hyosung GV 125 C",
+    "from": 2008,
+    "to": 2026
+  },
+  {
+    "models": "Hyosung GV 250 Aquila",
+    "from": 2000,
+    "to": 2026
+  },
+  {
+    "models": "Hyosung GV 250 EFI Aquila",
+    "from": 2008,
+    "to": 2026
+  },
+  {
+    "models": "Hyosung GV 650 Aquila",
+    "from": 2006,
+    "to": 2008
+  },
+  {
+    "models": "Hyosung GV 650 EFI Aquila",
+    "from": 2008,
+    "to": 2026
+  },
+  {
+    "models": "Hyosung GV 700 C EFI",
+    "from": 2010,
+    "to": 2026
+  },
+  {
+    "models": "Hyosung MS3 125",
+    "from": 2007,
+    "to": 2026
+  },
+  {
+    "models": "Hyosung MS3 250",
+    "from": 2007,
+    "to": 2026
+  },
+  {
+    "models": "Hyosung RT 125 D (DOHC)",
+    "from": 2007,
+    "to": 2026
+  },
+  {
+    "models": "Hyosung RX 125 D SM (DOHC)",
+    "from": 2007,
+    "to": 2026
+  },
+  {
+    "models": "Hyosung RX 125 D-E (DOHC)",
+    "from": 2007,
+    "to": 2026
+  },
+  {
+    "models": "Hyosung TE 450 Rapier",
+    "from": 2007,
+    "to": 2026
+  },
+  {
+    "models": "Italjet Millennium 125 4T LC",
+    "from": 2000,
+    "to": 2004
+  },
+  {
+    "models": "Kawasaki KLX 250 D1-D2",
+    "from": 1993,
+    "to": 1994
+  },
+  {
+    "models": "Kawasaki KLX 250 G1",
+    "from": 1994,
+    "to": 1997
+  },
+  {
+    "models": "Kawasaki KLX 250 T9F/TAF",
+    "from": 2009,
+    "to": 2026
+  },
+  {
+    "models": "Kawasaki KLX 300",
+    "from": 1997,
+    "to": 2003
+  },
+  {
+    "models": "Kawasaki KX 250F",
+    "from": 2006,
+    "to": 2010
+  },
+  {
+    "models": "Kawasaki Ninja 250R",
+    "from": 2008,
+    "to": 2012
+  },
+  {
+    "models": "Kawasaki Ninja 300",
+    "from": 2013,
+    "to": 2026
+  },
+  {
+    "models": "Kawasaki Versys-X 300",
+    "from": 2017,
+    "to": 2026
+  },
+  {
+    "models": "Kawasaki W650",
+    "from": 1999,
+    "to": 2005
+  },
+  {
+    "models": "Kawasaki W800 / Caf� / Street",
+    "from": 2011,
+    "to": 2026
+  },
+  {
+    "models": "Kawasaki Z300",
+    "from": 2015,
+    "to": 2026
+  },
+  {
+    "models": "Kenos 125-12B",
+    "from": 2007,
+    "to": 2026
+  },
+  {
+    "models": "KSR Moto Soho 125",
+    "from": 2012,
+    "to": 2026
+  },
+  {
+    "models": "KSR Moto TR 125",
+    "from": 2012,
+    "to": 2026
+  },
+  {
+    "models": "KSR Moto Zion 125",
+    "from": 2012,
+    "to": 2026
+  },
+  {
+    "models": "Kymco Cruiser 125",
+    "from": 2003,
+    "to": 2026
+  },
+  {
+    "models": "Kymco Venox 250",
+    "from": 2003,
+    "to": 2026
+  },
+  {
+    "models": "Kymco Xciting 500 Carb",
+    "from": 2005,
+    "to": 2006
+  },
+  {
+    "models": "Lexmoto Adrenaline 125",
+    "from": 2015,
+    "to": 2026
+  },
+  {
+    "models": "Lexmoto Valiant XF125R",
+    "from": 2015,
+    "to": 2026
+  },
+  {
+    "models": "Malaguti Madison 125",
+    "from": 1999,
+    "to": 2004
+  },
+  {
+    "models": "MBK Doodo 125",
+    "from": 2001,
+    "to": 2026
+  },
+  {
+    "models": "MBK Skyliner 125",
+    "from": 2001,
+    "to": 2026
+  },
+  {
+    "models": "MBK Thunder 125",
+    "from": 2001,
+    "to": 2026
+  },
+  {
+    "models": "Pulse Adrenaline 125",
+    "from": 2008,
+    "to": 2026
+  },
+  {
+    "models": "Rieju Marathon 200",
+    "from": 2010,
+    "to": 2026
+  },
+  {
+    "models": "Rieju Marathon 200 Pro",
+    "from": 2010,
+    "to": 2026
+  },
+  {
+    "models": "Rieju Marathon 250",
+    "from": 2010,
+    "to": 2026
+  },
+  {
+    "models": "Rieju Marathon 450",
+    "from": 2010,
+    "to": 2026
+  },
+  {
+    "models": "Rieju RS3 125",
+    "from": 2011,
+    "to": 2026
+  },
+  {
+    "models": "Rieju RS3 125 NKD",
+    "from": 2013,
+    "to": 2026
+  },
+  {
+    "models": "Sachs XTC 125 4T (�10 mm)",
+    "from": 2002,
+    "to": 2007
+  },
+  {
+    "models": "Scorpa SY 250 FR",
+    "from": 2007,
+    "to": 2026
+  },
+  {
+    "models": "Scorpa T-Ride 250F",
+    "from": 2008,
+    "to": 2026
+  },
+  {
+    "models": "Sinnis Apache 125",
+    "from": 2007,
+    "to": 2026
+  },
+  {
+    "models": "Sinnis Blade 125",
+    "from": 2007,
+    "to": 2026
+  },
+  {
+    "models": "Sinnis Max 125",
+    "from": 2007,
+    "to": 2026
+  },
+  {
+    "models": "Sinnis Stealth 125",
+    "from": 2007,
+    "to": 2026
+  },
+  {
+    "models": "Sinnis Trackstar 125",
+    "from": 2010,
+    "to": 2026
+  },
+  {
+    "models": "Sinnis Vista 125",
+    "from": 2007,
+    "to": 2026
+  },
+  {
+    "models": "Suzuki AN 125 S",
+    "from": 1995,
+    "to": 1996
+  },
+  {
+    "models": "Suzuki AN 125 X",
+    "from": 1998,
+    "to": 2026
+  },
+  {
+    "models": "Suzuki AN 650 A Burgman",
+    "from": 2004,
+    "to": 2026
+  },
+  {
+    "models": "Suzuki AN 650 Burgman",
+    "from": 2003,
+    "to": 2005
+  },
+  {
+    "models": "Suzuki DL 650 A V-Strom ABS",
+    "from": 2011,
+    "to": 2011
+  },
+  {
+    "models": "Suzuki DL 650 A V-Strom XP",
+    "from": 2010,
+    "to": 2010
+  },
+  {
+    "models": "Suzuki DL 650 V-Strom",
+    "from": 2003,
+    "to": 2006
+  },
+  {
+    "models": "Suzuki DL 650 V-Strom Twin Spark",
+    "from": 2007,
+    "to": 2010
+  },
+  {
+    "models": "Suzuki DR 125 SM",
+    "from": 2008,
+    "to": 2012
+  },
+  {
+    "models": "Suzuki DR-Z 400",
+    "from": 1999,
+    "to": 2007
+  },
+  {
+    "models": "Suzuki DR-Z 400 SM",
+    "from": 2005,
+    "to": 2007
+  },
+  {
+    "models": "Suzuki DR-Z 400S",
+    "from": 1999,
+    "to": 2007
+  },
+  {
+    "models": "Suzuki FL 125 S Address",
+    "from": 2007,
+    "to": 2014
+  },
+  {
+    "models": "Suzuki GSF 650 Bandit LC",
+    "from": 2008,
+    "to": 2010
+  },
+  {
+    "models": "Suzuki GSX 650 F",
+    "from": 2008,
+    "to": 2016
+  },
+  {
+    "models": "Suzuki GZ 125",
+    "from": 2004,
+    "to": 2011
+  },
+  {
+    "models": "Suzuki RV 125 Van Van",
+    "from": 2003,
+    "to": 2005
+  },
+  {
+    "models": "Suzuki SV 650",
+    "from": 1999,
+    "to": 2015
+  },
+  {
+    "models": "Suzuki SV 650 S",
+    "from": 1999,
+    "to": 2015
+  },
+  {
+    "models": "Suzuki UC 125 X Epicuro",
+    "from": 1999,
+    "to": 2002
+  },
+  {
+    "models": "Suzuki UH 125 Burgman",
+    "from": 2002,
+    "to": 2026
+  },
+  {
+    "models": "Suzuki UX 125 Sixteen",
+    "from": 2007,
+    "to": 2011
+  },
+  {
+    "models": "Suzuki VL 125 Intruder",
+    "from": 1999,
+    "to": 2008
+  },
+  {
+    "models": "SYM Citycom 300",
+    "from": 2008,
+    "to": 2026
+  },
+  {
+    "models": "SYM Euro MX 125",
+    "from": 2005,
+    "to": 2026
+  },
+  {
+    "models": "SYM GTS Voyager 125",
+    "from": 2005,
+    "to": 2007
+  },
+  {
+    "models": "SYM GTS Voyager 250",
+    "from": 2005,
+    "to": 2026
+  },
+  {
+    "models": "SYM HD Orbit 125",
+    "from": 2004,
+    "to": 2026
+  },
+  {
+    "models": "SYM HD Orbit 180",
+    "from": 2004,
+    "to": 2026
+  },
+  {
+    "models": "SYM Joyride 125 (19 mm)",
+    "from": 2005,
+    "to": 2026
+  },
+  {
+    "models": "SYM Joyride 180",
+    "from": 2002,
+    "to": 2026
+  },
+  {
+    "models": "SYM Joyride 200",
+    "from": 2009,
+    "to": 2026
+  },
+  {
+    "models": "SYM Shark 125 / R",
+    "from": 1999,
+    "to": 2005
+  },
+  {
+    "models": "SYM VS 125",
+    "from": 2006,
+    "to": 2026
+  },
+  {
+    "models": "TGB Bellavita 300i",
+    "from": 2013,
+    "to": 2026
+  },
+  {
+    "models": "TGB X-Motion 125",
+    "from": 2009,
+    "to": 2026
+  },
+  {
+    "models": "TM Racing EN 530F",
+    "from": 2014,
+    "to": 2026
+  },
+  {
+    "models": "TM Racing MX 530F",
+    "from": 2014,
+    "to": 2026
+  },
+  {
+    "models": "TM Racing SMM 530F",
+    "from": 2014,
+    "to": 2026
+  },
+  {
+    "models": "TM Racing SMR 530F",
+    "from": 2014,
+    "to": 2026
+  },
+  {
+    "models": "TM Racing SMX 530F",
+    "from": 2014,
+    "to": 2026
+  },
+  {
+    "models": "Yamaha FJR 1300 A/AS",
+    "from": 2006,
+    "to": 2012
+  },
+  {
+    "models": "Yamaha FJR 1300/A",
+    "from": 2001,
+    "to": 2005
+  },
+  {
+    "models": "Yamaha FZR 400 EXUP",
+    "from": 1988,
+    "to": 1990
+  },
+  {
+    "models": "Yamaha FZR 400 Genesis",
+    "from": 1986,
+    "to": 1987
+  },
+  {
+    "models": "Yamaha FZR 400 RR/SP",
+    "from": 1991,
+    "to": 1995
+  },
+  {
+    "models": "Yamaha FZS 600 Fazer",
+    "from": 1998,
+    "to": 2004
+  },
+  {
+    "models": "Yamaha MT-03 321",
+    "from": 2016,
+    "to": 2017
+  },
+  {
+    "models": "Yamaha WR 125R",
+    "from": 2009,
+    "to": 2026
+  },
+  {
+    "models": "Yamaha WR 125X",
+    "from": 2009,
+    "to": 2026
+  },
+  {
+    "models": "Yamaha WR 250F",
+    "from": 2001,
+    "to": 2006
+  },
+  {
+    "models": "Yamaha WR 400F",
+    "from": 1998,
+    "to": 2000
+  },
+  {
+    "models": "Yamaha WR 426F",
+    "from": 2001,
+    "to": 2002
+  },
+  {
+    "models": "Yamaha WR 450F",
+    "from": 2004,
+    "to": 2026
+  },
+  {
+    "models": "Yamaha XJ 600 S/N Diversion",
+    "from": 1992,
+    "to": 2002
+  },
+  {
+    "models": "Yamaha XN 125 Teos / Doodo",
+    "from": 2000,
+    "to": 2003
+  },
+  {
+    "models": "Yamaha XQ 125 Maxster / Thunder",
+    "from": 2001,
+    "to": 2003
+  },
+  {
+    "models": "Yamaha YFM 300 Grizzly",
+    "from": 2012,
+    "to": 2026
+  },
+  {
+    "models": "Yamaha YFM 700 Raptor",
+    "from": 2006,
+    "to": 2026
+  },
+  {
+    "models": "Yamaha YFZ 450",
+    "from": 2003,
+    "to": 2026
+  },
+  {
+    "models": "Yamaha YFZ 450R",
+    "from": 2009,
+    "to": 2026
+  },
+  {
+    "models": "Yamaha YP 125 Majesty / Skyliner",
+    "from": 1999,
+    "to": 2013
+  },
+  {
+    "models": "Yamaha YP 125 R X-Max",
+    "from": 2000,
+    "to": 2005
+  },
+  {
+    "models": "Yamaha YZ 250F",
+    "from": 2001,
+    "to": 2013
+  },
+  {
+    "models": "Yamaha YZ 400F",
+    "from": 1998,
+    "to": 1999
+  },
+  {
+    "models": "Yamaha YZ 426F",
+    "from": 2000,
+    "to": 2003
+  },
+  {
+    "models": "Yamaha YZ 450F",
+    "from": 2003,
+    "to": 2017
+  },
+  {
+    "models": "Yamaha YZF-R125",
+    "from": 2008,
+    "to": 2013
+  },
+  {
+    "models": "Yamaha YZF-R3",
+    "from": 2015,
+    "to": 2026
+  }
+]
