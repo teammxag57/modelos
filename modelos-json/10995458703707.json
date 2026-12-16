@@ -1,0 +1,72 @@
+[
+  {
+    "models": "HM-Moto CRE-F 450 X",
+    "from": 2005,
+    "to": 2013
+  },
+  {
+    "models": "Honda CRF 400 RX Red Moto",
+    "from": 2020,
+    "to": 2025
+  },
+  {
+    "models": "Honda CRF 400RX Red Moto Special",
+    "from": 2025,
+    "to": 2025
+  },
+  {
+    "models": "Honda CRF 450L",
+    "from": 2019,
+    "to": 2021
+  },
+  {
+    "models": "Honda CRF 450R",
+    "from": 2019,
+    "to": 2026
+  },
+  {
+    "models": "Honda CRF 450R Anniversary",
+    "from": 2023,
+    "to": 2024
+  },
+  {
+    "models": "Honda CRF 450R Red Moto",
+    "from": 2020,
+    "to": 2026
+  },
+  {
+    "models": "Honda CRF 450RWE",
+    "from": 2025,
+    "to": 2026
+  },
+  {
+    "models": "Honda CRF 450RX",
+    "from": 2017,
+    "to": 2026
+  },
+  {
+    "models": "Honda CRF 450RX Red Moto",
+    "from": 2020,
+    "to": 2026
+  },
+  {
+    "models": "Honda CRF 450RX Red Moto Special",
+    "from": 2025,
+    "to": 2026
+  },
+  {
+    "models": "Honda CRF 450RX Red Moto Supermoto",
+    "from": 2020,
+    "to": 2026
+  },
+  {
+    "models": "Honda CRF450X",
+    "from": 2005,
+    "to": 2018
+  },
+  {
+    "models": "Honda TRX 450 ER Sportrax",
+    "from": 2006,
+    "to": 2009
+  }
+]
