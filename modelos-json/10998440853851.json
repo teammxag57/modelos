@@ -1,12 +1,27 @@
 [
   {
-    "models": "Honda CRF 250RX",
-    "from": 2022,
-    "to": 2026
+    "models": "Husqvarna TC 125",
+    "from": 2014,
+    "to": 2015
   },
   {
-    "models": "Honda CRF 450RX",
-    "from": 2021,
-    "to": 2026
+    "models": "Husqvarna TC 250",
+    "from": 2014,
+    "to": 2016
+  },
+  {
+    "models": "Husqvarna TE 125",
+    "from": 2014,
+    "to": 2016
+  },
+  {
+    "models": "Husqvarna TE 250",
+    "from": 2014,
+    "to": 2016
+  },
+  {
+    "models": "Husqvarna TE 300",
+    "from": 2014,
+    "to": 2016
   }
 ]
