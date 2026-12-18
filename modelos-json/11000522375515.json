@@ -1,0 +1,32 @@
+[
+  {
+    "models": "KTM SX 250",
+    "from": 2017,
+    "to": 2018
+  },
+  {
+    "models": "KTM SX 300",
+    "from": 2017,
+    "to": 2018
+  },
+  {
+    "models": "KTM XC 250",
+    "from": 2017,
+    "to": 2018
+  },
+  {
+    "models": "KTM XC 250W",
+    "from": 2017,
+    "to": 2018
+  },
+  {
+    "models": "KTM XC 300",
+    "from": 2017,
+    "to": 2018
+  },
+  {
+    "models": "KTM XC 300W",
+    "from": 2017,
+    "to": 2018
+  }
+]
