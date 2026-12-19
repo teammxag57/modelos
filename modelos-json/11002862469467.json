@@ -1,0 +1,67 @@
+[
+  {
+    "models": "KTM EXC 250F",
+    "from": 2017,
+    "to": 2019
+  },
+  {
+    "models": "KTM EXC 350F",
+    "from": 2017,
+    "to": 2019
+  },
+  {
+    "models": "KTM EXC 450F",
+    "from": 2017,
+    "to": 2019
+  },
+  {
+    "models": "KTM EXC 450F Six Days",
+    "from": 2017,
+    "to": 2019
+  },
+  {
+    "models": "KTM EXC 500F",
+    "from": 2017,
+    "to": 2019
+  },
+  {
+    "models": "KTM SX 250F",
+    "from": 2016,
+    "to": 2018
+  },
+  {
+    "models": "KTM SX 250F Factory Edition",
+    "from": 2015,
+    "to": 2017
+  },
+  {
+    "models": "KTM SX 350F",
+    "from": 2016,
+    "to": 2018
+  },
+  {
+    "models": "KTM SX 450F",
+    "from": 2016,
+    "to": 2018
+  },
+  {
+    "models": "KTM SX 450F Factory Edition",
+    "from": 2015,
+    "to": 2017
+  },
+  {
+    "models": "KTM XC 250F",
+    "from": 2016,
+    "to": 2018
+  },
+  {
+    "models": "KTM XC 350F",
+    "from": 2016,
+    "to": 2018
+  },
+  {
+    "models": "KTM XC 450F",
+    "from": 2016,
+    "to": 2018
+  }
+]
