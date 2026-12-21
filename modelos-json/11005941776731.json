@@ -1,0 +1,92 @@
+[
+  {
+    "models": "Kawasaki KLX 450",
+    "from": 2008,
+    "to": 2009
+  },
+  {
+    "models": "Kawasaki KLX 450R",
+    "from": 2018,
+    "to": 2019
+  },
+  {
+    "models": "Kawasaki KX 125",
+    "from": 1992,
+    "to": 2005
+  },
+  {
+    "models": "Kawasaki KX 250",
+    "from": 1992,
+    "to": 2007
+  },
+  {
+    "models": "Kawasaki KX 250F",
+    "from": 2004,
+    "to": 2026
+  },
+  {
+    "models": "Kawasaki KX 250FX",
+    "from": 2021,
+    "to": 2026
+  },
+  {
+    "models": "Kawasaki KX 450F",
+    "from": 2006,
+    "to": 2026
+  },
+  {
+    "models": "Kawasaki KX 450FX",
+    "from": 2021,
+    "to": 2026
+  },
+  {
+    "models": "Kawasaki KX 450SR",
+    "from": 2022,
+    "to": 2026
+  },
+  {
+    "models": "Kawasaki KZ1000E",
+    "from": 1979,
+    "to": 1980
+  },
+  {
+    "models": "Kawasaki KZ1300",
+    "from": 1979,
+    "to": 1982
+  },
+  {
+    "models": "Kawasaki ZN1300 Voyager",
+    "from": 1983,
+    "to": 1988
+  },
+  {
+    "models": "Kawasaki ZX1100C Ninja ZX11",
+    "from": 1990,
+    "to": 1993
+  },
+  {
+    "models": "Kawasaki ZX1100E GPZ",
+    "from": 1995,
+    "to": 1997
+  },
+  {
+    "models": "Kawasaki ZX1100F1",
+    "from": 1996,
+    "to": ""
+  },
+  {
+    "models": "Suzuki RM 250Z",
+    "from": 2004,
+    "to": 2006
+  },
+  {
+    "models": "Triumph Speed 4",
+    "from": 2003,
+    "to": 2006
+  },
+  {
+    "models": "Yamaha VMX17 V MAX",
+    "from": 2009,
+    "to": 2020
+  }
+]
