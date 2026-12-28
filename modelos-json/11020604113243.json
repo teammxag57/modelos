@@ -1,82 +1,72 @@
 [
   {
-    "models": "Kawasaki KLR 650",
-    "from": 2022,
-    "to": 2025
+    "models": "Honda CR 125",
+    "from": 2000,
+    "to": 2007
   },
   {
-    "models": "Kawasaki KLR 650 ABS",
-    "from": 2022,
-    "to": ""
+    "models": "Honda CR 250",
+    "from": 2000,
+    "to": 2007
   },
   {
-    "models": "Kawasaki KLR 650 ADVENTURE",
-    "from": 2022,
+    "models": "Honda CRF 250R",
+    "from": 2004,
     "to": 2023
   },
   {
-    "models": "Kawasaki KLR 650 ADVENTURE ABS",
-    "from": 2022,
-    "to": 2026
-  },
-  {
-    "models": "Kawasaki KLR 650 S",
-    "from": 2023,
-    "to": 2026
-  },
-  {
-    "models": "Kawasaki KLR 650 S ABS",
-    "from": 2023,
-    "to": 2026
-  },
-  {
-    "models": "Kawasaki KLR 650 TRAVELER ABS",
-    "from": 2022,
-    "to": 2023
-  },
-  {
-    "models": "Kawasaki KLX 250S",
-    "from": 2018,
-    "to": 2020
-  },
-  {
-    "models": "Kawasaki KLX 300",
-    "from": 2022,
-    "to": 2026
-  },
-  {
-    "models": "Kawasaki KLX 300 SM",
-    "from": 2021,
-    "to": 2026
-  },
-  {
-    "models": "Kawasaki KLX 300R",
-    "from": 2020,
-    "to": 2026
-  },
-  {
-    "models": "Kawasaki KX 250F",
-    "from": 2021,
-    "to": 2026
-  },
-  {
-    "models": "Kawasaki KX 250FX",
-    "from": 2021,
-    "to": 2026
-  },
-  {
-    "models": "Kawasaki KX 450F",
+    "models": "Honda CRF 250RX",
     "from": 2019,
-    "to": 2026
+    "to": 2023
   },
   {
-    "models": "Kawasaki KX 450FX",
+    "models": "Honda CRF 250X",
+    "from": 2004,
+    "to": 2017
+  },
+  {
+    "models": "Honda CRF 450L",
+    "from": 2019,
+    "to": 2023
+  },
+  {
+    "models": "Honda CRF 450R",
+    "from": 2002,
+    "to": 2023
+  },
+  {
+    "models": "Honda CRF 450RL",
     "from": 2021,
-    "to": 2026
+    "to": 2023
   },
   {
-    "models": "Kawasaki KX 450SR",
-    "from": 2022,
-    "to": 2026
+    "models": "Honda CRF 450RX",
+    "from": 2017,
+    "to": 2023
+  },
+  {
+    "models": "Honda CRF 450X",
+    "from": 2005,
+    "to": 2023
+  },
+  {
+    "models": "Suzuki DR 650",
+    "from": 1996,
+    "to": 2005
+  },
+  {
+    "models": "Suzuki RM 250Z",
+    "from": 2007,
+    "to": 2023
+  },
+  {
+    "models": "Suzuki RM 450Z",
+    "from": 2005,
+    "to": 2023
+  },
+  {
+    "models": "Suzuki RMX 450",
+    "from": 2010,
+    "to": 2019
   }
 ]
