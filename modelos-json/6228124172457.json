@@ -1,0 +1,57 @@
+[
+  {
+    "models": "Gasgas EC 250F",
+    "from": 2012,
+    "to": 2015
+  },
+  {
+    "models": "Gasgas EC 300F",
+    "from": 2013,
+    "to": 2015
+  },
+  {
+    "models": "Husaberg FE 250",
+    "from": 2013,
+    "to": 2013
+  },
+  {
+    "models": "Husqvarna TC 449",
+    "from": 2011,
+    "to": 2014
+  },
+  {
+    "models": "KTM 450 RALLY",
+    "from": 2014,
+    "to": 2014
+  },
+  {
+    "models": "KTM EXC 250F",
+    "from": 2007,
+    "to": 2013
+  },
+  {
+    "models": "KTM SX 250F",
+    "from": 2006,
+    "to": 2012
+  },
+  {
+    "models": "KTM SX 450F",
+    "from": 2007,
+    "to": 2012
+  },
+  {
+    "models": "TM Racing EN 450F",
+    "from": 2014,
+    "to": 2026
+  },
+  {
+    "models": "TM Racing MX 450F",
+    "from": 2014,
+    "to": 2026
+  },
+  {
+    "models": "Yamaha WR 250F",
+    "from": 2007,
+    "to": 2014
+  }
+]
