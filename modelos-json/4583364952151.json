@@ -15,11 +15,6 @@
     "to": 2023
   },
   {
-    "models": "Gasgas EX 450F",
-    "from": 2021,
-    "to": 2023
-  },
-  {
     "models": "Gasgas MC 125",
     "from": 2021,
     "to": 2023
@@ -86,16 +81,6 @@
   },
   {
     "models": "KTM EXC 450F",
-    "from": 2017,
-    "to": 2023
-  },
-  {
-    "models": "KTM EXC 450F",
-    "from": 2017,
-    "to": 2023
-  },
-  {
-    "models": "KTM EXC 500F",
     "from": 2017,
     "to": 2023
   },
