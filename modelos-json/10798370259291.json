@@ -1,0 +1,287 @@
+[
+  {
+    "models": "Beta 450 RR",
+    "from": 2010,
+    "to": 2012
+  },
+  {
+    "models": "Beta 450 RR 4T",
+    "from": 2013,
+    "to": 2014
+  },
+  {
+    "models": "Beta 498 RR 4T",
+    "from": 2013,
+    "to": 2015
+  },
+  {
+    "models": "Beta 520 RR",
+    "from": 2010,
+    "to": 2012
+  },
+  {
+    "models": "Gasgas 125 2T SUPERMOTARD",
+    "from": 2002,
+    "to": 2005
+  },
+  {
+    "models": "Gasgas EC 125",
+    "from": 1997,
+    "to": 1998
+  },
+  {
+    "models": "Gasgas 125 EC 2T",
+    "from": 2001,
+    "to": 2006
+  },
+  {
+    "models": "Gasgas 125 MX",
+    "from": 2007,
+    "to": 2007
+  },
+  {
+    "models": "Gasgas 125 Pampera",
+    "from": 2001,
+    "to": 2006
+  },
+  {
+    "models": "Gasgas 125 TT",
+    "from": 1994,
+    "to": 1995
+  },
+  {
+    "models": "Gasgas EC 200",
+    "from": 1999,
+    "to": 2002
+  },
+  {
+    "models": "Gasgas 250 2T SUPERMOTARD",
+    "from": 2002,
+    "to": 2006
+  },
+  {
+    "models": "Gasgas EC 250",
+    "from": 2000,
+    "to": 2000
+  },
+  {
+    "models": "Gasgas EC 250",
+    "from": 2018,
+    "to": 2024
+  },
+  {
+    "models": "Gasgas 250 Pampera",
+    "from": 1998,
+    "to": 2005
+  },
+  {
+    "models": "Gasgas 250 TT",
+    "from": 1994,
+    "to": 1995
+  },
+  {
+    "models": "Gasgas EC 300",
+    "from": 2001,
+    "to": 2012
+  },
+  {
+    "models": "Gasgas 400 4T SUPERMOTARD",
+    "from": 2002,
+    "to": 2002
+  },
+  {
+    "models": "Gasgas 400 EC FSE",
+    "from": 2002,
+    "to": 2003
+  },
+  {
+    "models": "Gasgas 450 FSE, FSR",
+    "from": 2004,
+    "to": 2010
+  },
+  {
+    "models": "Gasgas 450 Supermotard SM",
+    "from": 2004,
+    "to": 2006
+  },
+  {
+    "models": "Gasgas 500 FSE",
+    "from": 2006,
+    "to": 2006
+  },
+  {
+    "models": "Gasgas EC 515 FSR",
+    "from": 2009,
+    "to": 2010
+  },
+  {
+    "models": "Honda CR 125",
+    "from": 1983,
+    "to": 1984
+  },
+  {
+    "models": "Honda CR 125",
+    "from": 1997,
+    "to": 1997
+  },
+  {
+    "models": "Honda CRF 150F",
+    "from": 2003,
+    "to": 2006
+  },
+  {
+    "models": "Honda XR 600",
+    "from": 1988,
+    "to": 1990
+  },
+  {
+    "models": "Honda XR 600",
+    "from": 1991,
+    "to": 2001
+  },
+  {
+    "models": "Husqvarna 300 WR",
+    "from": 2009,
+    "to": 2010
+  },
+  {
+    "models": "Husqvarna 300 WR",
+    "from": 2011,
+    "to": 2013
+  },
+  {
+    "models": "Husqvarna TR 650",
+    "from": 2013,
+    "to": 2015
+  },
+  {
+    "models": "Kawasaki KDX 200",
+    "from": 1984,
+    "to": 1985
+  },
+  {
+    "models": "Kawasaki KDX 250",
+    "from": 1991,
+    "to": 1994
+  },
+  {
+    "models": "Kawasaki KLX 400 R",
+    "from": 2003,
+    "to": 2003
+  },
+  {
+    "models": "Kawasaki KLX 400 SR",
+    "from": 2003,
+    "to": 2003
+  },
+  {
+    "models": "Kawasaki KLX 650 C1-C4",
+    "from": 1993,
+    "to": 1996
+  },
+  {
+    "models": "Kawasaki KX 125",
+    "from": 1996,
+    "to": 1998
+  },
+  {
+    "models": "Kawasaki KX 250",
+    "from": 1985,
+    "to": 1985
+  },
+  {
+    "models": "Kawasaki KX 250",
+    "from": 1994,
+    "to": 1996
+  },
+  {
+    "models": "Kawasaki KX 250F",
+    "from": 2006,
+    "to": 2010
+  },
+  {
+    "models": "KTM 125 Enduro",
+    "from": 1988,
+    "to": 1988
+  },
+  {
+    "models": "KTM 125 Enduro",
+    "from": 1990,
+    "to": 1990
+  },
+  {
+    "models": "KTM 125 XC-W",
+    "from": 2017,
+    "to": 2024
+  },
+  {
+    "models": "KTM 125 XC-W TPI",
+    "from": 2020,
+    "to": 2024
+  },
+  {
+    "models": "KTM 200 SX",
+    "from": 2003,
+    "to": 2006
+  },
+  {
+    "models": "Sherco SE 250",
+    "from": 2013,
+    "to": 2014
+  },
+  {
+    "models": "Sherco SE 250R",
+    "from": 2013,
+    "to": 2016
+  },
+  {
+    "models": "Sherco SEF 250",
+    "from": 2009,
+    "to": 2014
+  },
+  {
+    "models": "Sherco SE 300",
+    "from": 2013,
+    "to": 2014
+  },
+  {
+    "models": "Sherco SE 300R",
+    "from": 2013,
+    "to": 2017
+  },
+  {
+    "models": "Sherco SEF 450",
+    "from": 2013,
+    "to": 2014
+  },
+  {
+    "models": "Sherco SX 2.5I F Cross",
+    "from": 2009,
+    "to": 2012
+  },
+  {
+    "models": "Suzuki RM 250Z",
+    "from": 2007,
+    "to": 2009
+  },
+  {
+    "models": "Yamaha YZ 125",
+    "from": 1997,
+    "to": 2024
+  },
+  {
+    "models": "Yamaha YZ 250F",
+    "from": 2001,
+    "to": 2024
+  },
+  {
+    "models": "Yamaha YZ 250F",
+    "from": 2005,
+    "to": 2024
+  },
+  {
+    "models": "Yamaha YZ 490",
+    "from": 1986,
+    "to": 1990
+  }
+]
