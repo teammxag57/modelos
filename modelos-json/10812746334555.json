@@ -1,21 +1,21 @@
 [
   {
-    "models": "YAMAHA WR 250F",
+    "models": "Yamaha WR 250F",
     "from": 2015,
     "to": 2019
   },
   {
-    "models": "YAMAHA WR 450F",
+    "models": "Yamaha WR 450F",
     "from": 2015,
     "to": 2018
   },
   {
-    "models": "YAMAHA YZ 250F",
+    "models": "Yamaha YZ 250F",
     "from": 2014,
     "to": 2018
   },
   {
-    "models": "YAMAHA YZ 450F",
+    "models": "Yamaha YZ 450F",
     "from": 2014,
     "to": 2017
   }
